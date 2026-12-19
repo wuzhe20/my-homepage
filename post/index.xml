@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on 猫鼠乐园</title><link>https://wuzhe20.github.io/my-homepage/post/</link><description>Recent content in Posts on 猫鼠乐园</description><generator>Hugo -- gohugo.io</generator><language>zh-CN</language><copyright>猫鼠乐园</copyright><lastBuildDate>Wed, 08 Jul 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://wuzhe20.github.io/my-homepage/post/index.xml" rel="self" type="application/rss+xml"/><item><title>古典音乐听法小册：拉赫马尼诺夫、韦伯、莫扎特</title><link>https://wuzhe20.github.io/my-homepage/p/classical-listening-guide-rachmaninoff-weber-mozart/</link><pubDate>Wed, 08 Jul 2026 00:00:00 +0000</pubDate><guid>https://wuzhe20.github.io/my-homepage/p/classical-listening-guide-rachmaninoff-weber-mozart/</guid><description>&lt;img src="https://wuzhe20.github.io/my-homepage/img/helena-hertz-wWZzXlDpMog-unsplash.webp" alt="Featured image of post 古典音乐听法小册：拉赫马尼诺夫、韦伯、莫扎特" /&gt;&lt;h2 id="写在前面如何听古典音乐才不容易睡着"&gt;写在前面：如何听古典音乐才不容易睡着
+&lt;/h2&gt;&lt;p&gt;第一次听古典音乐，很容易陷入一种尴尬：明明知道它“应该很好”，但耳朵却抓不住东西。旋律很长，歌词没有，乐队又像一团云一样铺开，听着听着就开始走神，最后不知不觉睡过去。&lt;/p&gt;</description></item><item><title>PDE数值解复习</title><link>https://wuzhe20.github.io/my-homepage/p/pde%E6%95%B0%E5%80%BC%E8%A7%A3/</link><pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate><guid>https://wuzhe20.github.io/my-homepage/p/pde%E6%95%B0%E5%80%BC%E8%A7%A3/</guid><description>&lt;img src="https://wuzhe20.github.io/my-homepage/img/helena-hertz-wWZzXlDpMog-unsplash.webp" alt="Featured image of post PDE数值解复习" /&gt;&lt;h1 id="pde-数值解期末考试复习"&gt;PDE 数值解期末考试复习
+&lt;/h1&gt;&lt;p&gt;&lt;strong&gt;BNU研究生课程&lt;/strong&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="常用网格与差分记号"&gt;常用网格与差分记号
+&lt;/h2&gt;&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;网格&lt;/th&gt;
+&lt;th&gt;$x_j=jh,\; t_n=n\tau$；二维 $x_j=j h_x,\; y_k=k h_y$&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;差分算子&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;$\delta_x u_j=u_{j+1/2}-u_{j-1/2}$， $\Delta_+ u_j=u_{j+1}-u_j$， $\Delta_- u_j=u_j-u_{j-1}$&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;二阶中心&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;$\delta_x^2 u_j=u_{j+1}-2u_j+u_{j-1}$&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;时间层&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;$u_j^n\approx u(x_j,t_n)$，$u_{j,k}^n\approx u(x_j,y_k,t_n)$&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;网比&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;$r=\tau/h^2$（抛物），$\nu=c\tau/h$（对流）&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;hr&gt;
+&lt;h2 id="椭圆型方程"&gt;椭圆型方程
+&lt;/h2&gt;&lt;h3 id="模型问题"&gt;模型问题
+&lt;/h3&gt;$$-\Delta u=-(u_{xx}+u_{yy})=f(x,y),\quad (x,y)\in\Omega; \qquad u|_{\partial\Omega}=g.$$&lt;h3 id="五点差分格式"&gt;五点差分格式
+&lt;/h3&gt;&lt;p&gt;对正方形网格 $h=h_x=h_y$：
+&lt;/p&gt;</description></item><item><title>SDE</title><link>https://wuzhe20.github.io/my-homepage/p/%E9%9A%8F%E6%9C%BA%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B/</link><pubDate>Sat, 29 Nov 2025 00:00:00 +0000</pubDate><guid>https://wuzhe20.github.io/my-homepage/p/%E9%9A%8F%E6%9C%BA%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B/</guid><description>&lt;img src="https://wuzhe20.github.io/my-homepage/img/helena-hertz-wWZzXlDpMog-unsplash.webp" alt="Featured image of post SDE" /&gt;&lt;p&gt;    本文主要参考港中深的暑期班讲义和Bernt的入门级教材，本人才疏学浅，也非概率或金融方向，内容仅供参考。
+&lt;br&gt;
+    我们要研究如何求解以下形式的方程
+&lt;/p&gt;
+$$ \dfrac{dX}{dt} = b(t,X_t) + \sigma(t,X_t)\cdot B_t
+$$&lt;p&gt;
+其中b和$\sigma$是给定的函数。我们先考虑一维情况
+&lt;br&gt;
+对于连续的鞅, 我们有如下重要的不等式(不加证明)。&lt;/p&gt;</description></item></channel></rss>

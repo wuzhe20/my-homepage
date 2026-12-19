@@ -1,0 +1,1 @@
+(()=>{var t=matchMedia("(prefers-color-scheme: dark)");function a(){let e="auto";try{e=localStorage.getItem("StackColorScheme")||"auto"}catch{}document.documentElement.dataset.scheme=e==="dark"||e==="auto"&&t.matches?"dark":"light"}t.addEventListener("change",a);a();})();
